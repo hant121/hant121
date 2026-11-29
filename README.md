@@ -1,3 +1,3 @@
-_**You make me sick, you and your pathetic girly whining... You're not a MAN! You're just a little kitty-cat who's afraid to fight! Know what?! YOU CAN GO TO HELL! HAHAHAHAHA! UGH! (gets kicked by Kyo in the face)**_
+_**Killing for your own ideas... even a bandit could do that if it's killing a complete stranger. However, it's a completely different thing when it comes to killing a relative or a friend. Desire alone isn't enough. You need indomitable will and unwavering beliefs.**_
 
-Sohma Hatsuharu (Fruits Basket)
+Ichijiku Chisato (Brynhildr in the Darkness)
