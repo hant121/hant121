@@ -1,3 +1,3 @@
-_**It is only through the eyes of others that our lives have any meaning.**_
+_**Nothing less from you, Azusagawa. Such a rascal.**_
 
-Haku (Naruto)
+Rio Futaba (Rascal Does Not Dream of Bunny Girl Senpai)
