@@ -1,3 +1,3 @@
-_**Nothing less from you, Azusagawa. Such a rascal.**_
+_**Love grows over time. He will eventually become the most important person in your life.**_
 
-Rio Futaba (Rascal Does Not Dream of Bunny Girl Senpai)
+Touko (The Ogre's Bride)
