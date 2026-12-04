@@ -1,3 +1,3 @@
-_**Love grows over time. He will eventually become the most important person in your life.**_
+_**Just as water can overfill a container. Madness is all the same.**_
 
-Touko (The Ogre's Bride)
+Ryōhei Arisu (Alice in Borderland)
