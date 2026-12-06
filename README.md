@@ -1,3 +1,3 @@
-_**Your so-called "self-sacrifice" only satisfies yourself. Do you think you can save people with it? You're only protecting yourself! You don't know the suffering endured by those left alive. With your childish actions, you're only pushing the pain onto other people!**_
+_**It doesn't matter if you can make 100 friends. Instead, make real friends who are as important to you as 100 is to them. It doesn't matter if you have one, as long as it's a friend that you care about.**_
 
-Elliot Nightray (Pandora Hearts)
+Yozora Mikazuki (Boku wa Tomodachi ga Sukunai)
