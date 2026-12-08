@@ -1,3 +1,3 @@
-_**Play to the last note, and leave no regrets.**_
+_**What kind of mad scientist worries about not getting enough vegetables?**_
 
-Kiyora Miki (Nodame Cantabile)
+Okabe Rintarou (Steins;Gate)
