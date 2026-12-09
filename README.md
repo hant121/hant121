@@ -1,3 +1,3 @@
-_**What kind of mad scientist worries about not getting enough vegetables?**_
+_**That’s right. Worried about being discovered, living in fear. It’s a painful thing.**_
 
-Okabe Rintarou (Steins;Gate)
+Ai Haibara (Case Closed)
